@@ -1,0 +1,98 @@
+{
+  "siteName": "Drafting Docs",
+  "domain": "drafting-docs.vercel.app",
+  "tagline": "Git-backed MDX documentation workspace and developer portal.",
+  "repository": "thearmanhossen/drafting-docs",
+  "branch": "main",
+  "defaultTheme": "light",
+  "themeModePreference": "system",
+  "logoPreset": "orange-book",
+  "customLogoDataUrl": "",
+  "accentColor": "#F38020",
+  "accentPreset": "orange",
+  "fontPairing": "redhat-instrument",
+  "codeTheme": "github-dark",
+  "cornerRadius": "14px",
+  "buttonStyle": "solid",
+  "enableSearch": true,
+  "enableCopyMarkdown": true,
+  "enableToc": true,
+  "enableFeedback": true,
+  "cursorEffect": "none",
+  "buttonZoomEffect": "none",
+  "buttonHoverEffect": "none",
+  "headerNav": [
+    {
+      "id": "nav-docs",
+      "label": "Docs",
+      "href": "/docs",
+      "openInNewTab": false,
+      "children": [
+        {
+          "id": "sub-intro",
+          "label": "Introduction",
+          "href": "/docs/getting-started/introduction",
+          "description": "Overview and core concepts",
+          "openInNewTab": false
+        },
+        {
+          "id": "sub-quickstart",
+          "label": "Quickstart",
+          "href": "/docs/getting-started/quickstart",
+          "description": "Launch your docs site in minutes",
+          "openInNewTab": false
+        },
+        {
+          "id": "sub-install",
+          "label": "Installation",
+          "href": "/docs/getting-started/installation",
+          "description": "Local setup and environment config",
+          "openInNewTab": false
+        }
+      ]
+    },
+    {
+      "id": "nav-guides",
+      "label": "Guides",
+      "href": "/docs/guides/authoring-mdx",
+      "openInNewTab": false,
+      "children": [
+        {
+          "id": "sub-mdx",
+          "label": "Authoring MDX",
+          "href": "/docs/guides/authoring-mdx",
+          "description": "Components, callouts, and code blocks",
+          "openInNewTab": false
+        },
+        {
+          "id": "sub-sidebar",
+          "label": "Sidebar Navigation",
+          "href": "/docs/guides/navigation-sidebar",
+          "description": "Organizing docs groups and links",
+          "openInNewTab": false
+        },
+        {
+          "id": "sub-themes",
+          "label": "Custom Themes",
+          "href": "/docs/guides/custom-themes",
+          "description": "Light, dark, and brand styling",
+          "openInNewTab": false
+        }
+      ]
+    },
+    {
+      "id": "nav-api",
+      "label": "API Reference",
+      "href": "/docs/api-reference/authentication",
+      "openInNewTab": false,
+      "children": []
+    },
+    {
+      "id": "nav-changelog",
+      "label": "Changelog",
+      "href": "/docs/changelog/v2-0-release",
+      "openInNewTab": false,
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+---
+title: "Custom Themes & Branding"
+description: "Configure light and dark mode palettes, typography tokens, and brand icon presets."
+category: "guides"
+status: "in-review"
+author: "Samir Ahmed"
+updatedAt: "2026-12-23"
+tags: ["theming", "tailwind", "dark-mode"]
+order: 3
+---
+
+# Custom Themes & Branding
+
+Drafting Docs pairs a high-contrast light studio canvas (`#F9FAFB` background, `#FFFFFF` surfaces) with a deep neutral dark mode (`#09090B` background, `#111114` surfaces) and Cloudflare Orange (`#F38020`) primary accents.
+
+## Typography Tokens
+
+- **Display & Headings:** `Red Hat Text` with tight negative tracking for crisp hierarchy.
+- **UI & Body Prose:** `Instrument Sans` tuned for dense tables and long-form technical reading.
+- **Code & Metrics:** `Spline Sans Mono` with `tabular-nums` for vertical digit alignment.
+
+## Dual-Theme Tailwind v4 Setup
+
+Tailwind CSS v4 relies on `@custom-variant dark` so toggling `.dark` on `document.documentElement` updates every utility class reliably without CSS `!important` overrides:
+
+```css
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+```
+
+## Updating Brand Metadata
+
+Visit `/settings` to update your site title, custom domain, tagline, repository slug, default theme mode, and brand logo mark preset. Saving writes directly to `content/site-settings.json` and updates the navigation rail immediately.

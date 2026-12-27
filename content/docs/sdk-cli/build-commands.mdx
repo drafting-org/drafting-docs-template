@@ -1,0 +1,34 @@
+---
+title: "Build & Validation Commands"
+description: "TypeScript checking, Next.js standalone builds, and production startup commands."
+category: "sdk-cli"
+status: "published"
+author: "Tariq Rahman"
+updatedAt: "2026-12-15"
+tags: ["cli", "build", "typescript"]
+order: 2
+---
+
+# Build & Validation Commands
+
+Use these standard npm scripts to verify code quality and build the Next.js application before deployment.
+
+## Available Scripts
+
+| Command | Purpose |
+| :--- | :--- |
+| `npm run dev` | Starts Next.js dev server bound to `0.0.0.0:3000` |
+| `npm run lint` | Runs `tsc --noEmit` to enforce strict TypeScript checks |
+| `npm run build` | Compiles production Next.js App Router bundle and standalone output |
+| `npm run start` | Runs the compiled production server on port `3000` |
+
+## Pre-Release Checklist
+
+1. Confirm `npm run lint` exits with zero TypeScript errors.
+2. Confirm `npm run build` completes cleanly.
+3. Verify `/analytics` shows zero broken sidebar slugs and zero missing descriptions on published pages.
+4. Review `/commits` to confirm recent document edits carry descriptive messages.
+
+```bash
+npm run lint && npm run build
+```

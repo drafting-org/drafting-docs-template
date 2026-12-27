@@ -1,0 +1,1420 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site &amp; Theme Settings — Drafting Docs</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Crect%20width%3D%2224%22%20height%3D%2224%22%20rx%3D%226%22%20fill%3D%22%23F38020%22%2F%3E%3Csvg%20x%3D%224%22%20y%3D%224%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%231D1F20%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M2%203h6a4%204%200%200%201%204%204v14a3%203%200%200%200-3-3H2z%22%2F%3E%3Cpath%20d%3D%22M22%203h-6a4%204%200%200%200-4%204v14a3%203%200%200%201%203-3h7z%22%2F%3E%3C%2Fsvg%3E%3C%2Fsvg%3E">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cloudflare-orange': '#F38020',
+        'deep-orange': '#D96B10',
+        'warm-amber': '#FAAE40',
+        'pure-white': '#FFFFFF',
+        'soft-off-white': '#F9FAFB',
+        'dark-charcoal': '#1D1F20',
+        'slate-gray': '#404041',
+        'light-border-gray': '#E5E7EB',
+        'rail': '#FFFFFF',
+        'rail-surface': '#F9FAFB',
+        'rail-border': '#E5E7EB',
+        'on-rail': '#1D1F20',
+        'on-rail-muted': '#404041',
+        'rail-active': '#F38020',
+        'on-rail-active': '#1D1F20',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#0369A1',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F2FE',
+        'on-info-container': '#0C4A6E',
+        'light-primary': '#F38020',
+        'light-on-primary': '#1D1F20',
+        'light-primary-container': '#FAAE40',
+        'light-on-primary-container': '#1D1F20',
+        'light-secondary': '#D96B10',
+        'light-on-secondary': '#1D1F20',
+        'light-secondary-container': '#F9FAFB',
+        'light-on-secondary-container': '#404041',
+        'light-tertiary': '#006591',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E0F2FE',
+        'light-on-tertiary-container': '#003A56',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9FAFB',
+        'light-on-background': '#1D1F20',
+        'light-surface': '#F9FAFB',
+        'light-surface-dim': '#E5E7EB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9FAFB',
+        'light-surface-container': '#E5E7EB',
+        'light-surface-container-high': '#D1D5DB',
+        'light-surface-container-highest': '#9CA3AF',
+        'light-on-surface': '#1D1F20',
+        'light-surface-variant': '#F9FAFB',
+        'light-on-surface-variant': '#404041',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#E5E7EB',
+        'light-inverse-surface': '#1D1F20',
+        'light-inverse-on-surface': '#F9FAFB',
+        'light-inverse-primary': '#F38020',
+        'dark-primary': '#F38020',
+        'dark-on-primary': '#1D1F20',
+        'dark-primary-container': '#D96B10',
+        'dark-on-primary-container': '#1D1F20',
+        'dark-secondary': '#FAAE40',
+        'dark-on-secondary': '#1D1F20',
+        'dark-secondary-container': '#2B2D2F',
+        'dark-on-secondary-container': '#F9FAFB',
+        'dark-tertiary': '#89CEFF',
+        'dark-on-tertiary': '#00344D',
+        'dark-tertiary-container': '#004C6E',
+        'dark-on-tertiary-container': '#C9E6FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D1F20',
+        'dark-on-background': '#F9FAFB',
+        'dark-surface': '#1D1F20',
+        'dark-surface-dim': '#1D1F20',
+        'dark-surface-bright': '#2B2D2F',
+        'dark-surface-container-lowest': '#161819',
+        'dark-surface-container-low': '#242628',
+        'dark-surface-container': '#2B2D2F',
+        'dark-surface-container-high': '#36383A',
+        'dark-surface-container-highest': '#404041',
+        'dark-on-surface': '#F9FAFB',
+        'dark-surface-variant': '#2B2D2F',
+        'dark-on-surface-variant': '#E5E7EB',
+        'dark-outline': '#9CA3AF',
+        'dark-outline-variant': '#404041',
+        'dark-inverse-surface': '#F9FAFB',
+        'dark-inverse-on-surface': '#1D1F20',
+        'dark-inverse-primary': '#D96B10',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '18px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>/* Drafting Docs — Unified Light & Dark Mode Support */
+html.dark body {
+  background-color: #09090b !important;
+  color: #f4f4f5 !important;
+}
+
+html.dark .bg-light-surface,
+html.dark .bg-soft-off-white {
+  background-color: #09090b !important;
+}
+
+html.dark .bg-light-surface-container-lowest,
+html.dark .bg-pure-white {
+  background-color: #111114 !important;
+}
+
+html.dark .bg-light-surface-container,
+html.dark .bg-light-surface-container-low,
+html.dark .bg-light-surface-container-high {
+  background-color: #18181b !important;
+}
+
+html.dark .bg-rail {
+  background-color: #0c0c0f !important;
+}
+
+html.dark .bg-rail-surface {
+  background-color: #16161a !important;
+}
+
+html.dark .border-rail-border {
+  border-color: #27272a !important;
+}
+
+html.dark .text-on-rail {
+  color: #f4f4f5 !important;
+}
+
+html.dark .text-on-rail-muted {
+  color: #a1a1aa !important;
+}
+
+html.dark .text-light-on-surface,
+html.dark .text-dark-charcoal {
+  color: #f4f4f5 !important;
+}
+
+html.dark .text-light-on-surface-variant,
+html.dark .text-slate-gray {
+  color: #a1a1aa !important;
+}
+
+html.dark .border-light-outline-variant,
+html.dark .border-light-border-gray,
+html.dark .border-light-outline {
+  border-color: #27272a !important;
+}
+
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background-color: #18181b !important;
+  color: #f4f4f5 !important;
+  border-color: #27272a !important;
+}
+
+html.dark .hover\:bg-soft-off-white:hover,
+html.dark .hover\:bg-pure-white:hover,
+html.dark .hover\:bg-light-surface:hover {
+  background-color: #18181b !important;
+}
+
+html.dark .bg-light-primary-container {
+  background-color: rgba(243, 128, 32, 0.18) !important;
+}
+
+html.dark .text-light-on-primary-container {
+  color: #fdba74 !important;
+}
+
+html.dark .bg-success-container {
+  background-color: rgba(16, 185, 129, 0.18) !important;
+}
+
+html.dark .text-on-success-container {
+  color: #6ee7b7 !important;
+}
+
+html.dark .bg-warning-container {
+  background-color: rgba(245, 158, 11, 0.18) !important;
+}
+
+html.dark .text-warning {
+  color: #fcd34d !important;
+}
+
+html.dark pre,
+html.dark code {
+  color: #e4e4e7;
+}
+</style>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script>(function () {
+  const THEME_KEY = 'drafting_theme_mode';
+  const LOGO_KEY = 'drafting_brand_logo';
+
+  const LOGO_PRESETS = {
+    'orange-book': {
+      label: 'Drafting Classic',
+      bg: '#F38020',
+      fg: '#1D1F20',
+      svg: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>'
+    },
+    'emerald-code': {
+      label: 'Emerald MDX',
+      bg: '#10B981',
+      fg: '#09090B',
+      svg: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>'
+    },
+    'amber-spark': {
+      label: 'Amber Studio',
+      bg: '#FAAE40',
+      fg: '#1D1F20',
+      svg: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/></svg>'
+    },
+    'slate-minimal': {
+      label: 'Monochrome Slate',
+      bg: '#1D1F20',
+      fg: '#FFFFFF',
+      svg: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>'
+    }
+  };
+
+  function resolveIsDark(mode) {
+    if (mode === 'dark') return true;
+    if (mode === 'light') return false;
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+
+  function applyThemeMode(mode) {
+    const isDark = resolveIsDark(mode || 'light');
+    document.documentElement.classList.toggle('dark', isDark);
+    const iconName = isDark ? 'sun' : 'moon';
+    document.querySelectorAll('[data-theme-toggle-icon], #themeIcon').forEach((el) => {
+      el.setAttribute('data-lucide', iconName);
+      if (typeof hydrateLucideElement === 'function') {
+        hydrateLucideElement(el);
+      }
+    });
+  }
+
+  function buildFaviconUri(presetId, customDataUrl) {
+    if (customDataUrl) return customDataUrl;
+    const p = LOGO_PRESETS[presetId] || LOGO_PRESETS['orange-book'];
+    const inner = p.svg.replace('width="16" height="16"', 'x="4" y="4" width="16" height="16"').replace(/currentColor/g, p.fg);
+    const fullSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="${p.bg}"/>${inner}</svg>`;
+    return 'data:image/svg+xml,' + encodeURIComponent(fullSvg);
+  }
+
+  function applyBrandLogo(presetId, customDataUrl) {
+    const p = LOGO_PRESETS[presetId] || LOGO_PRESETS['orange-book'];
+    const faviconUri = buildFaviconUri(presetId, customDataUrl);
+
+    let link = document.querySelector('link[rel="icon"]');
+    if (!link) {
+      link = document.createElement('link');
+      link.rel = 'icon';
+      link.type = 'image/svg+xml';
+      document.head.appendChild(link);
+    }
+    link.href = faviconUri;
+
+    document.querySelectorAll('[data-brand-logo]').forEach((el) => {
+      if (customDataUrl) {
+        el.style.backgroundColor = 'transparent';
+        el.style.color = '';
+        el.innerHTML = `<img src="${customDataUrl}" alt="Drafting Docs Logo" class="w-full h-full object-cover rounded" />`;
+      } else {
+        el.style.backgroundColor = p.bg;
+        el.style.color = p.fg;
+        el.innerHTML = p.svg;
+      }
+    });
+  }
+
+  const SIDEBAR_ICONS_KEY = 'drafting_sidebar_icons';
+
+  const LUCIDE_FALLBACK_PATHS = {
+    'rocket': '<path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>',
+    'shield-check': '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/>',
+    'code-2': '<path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/>',
+    'book-open': '<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>',
+    'terminal': '<polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/>',
+    'webhook': '<path d="M18 16.98h-5.99c-1.1 0-1.95.94-2.48 1.9A4 4 0 0 1 2 17c.01-.7.2-1.4.57-2"/><path d="m6 17 3.13-5.78c.53-.97.1-2.18-.5-3.1a4 4 0 1 1 6.89-4.06"/><path d="m12 6 3.13 5.73C15.66 12.7 16.9 13 18 13a4 4 0 0 1 0 8"/>',
+    'layers': '<path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/>',
+    'history': '<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/>',
+    'file-text': '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/>',
+    'lock': '<rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
+    'key': '<path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4"/><path d="m21 2-9.6 9.6"/><circle cx="7.5" cy="15.5" r="5.5"/>',
+    'folder': '<path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/>',
+    'sparkles': '<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/>',
+    'zap': '<path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/>',
+    'database': '<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/>',
+    'globe': '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>',
+    'cpu': '<rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/>',
+    'git-branch': '<line x1="6" x2="6" y1="3" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/>',
+    'compass': '<circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>',
+    'package': '<path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/>',
+    'server': '<rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/>',
+    'cloud': '<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>',
+    'settings': '<path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/>',
+    'bookmark': '<path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/>',
+    'tag': '<path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/>',
+    'bell': '<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',
+    'star': '<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>',
+    'box': '<path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/>',
+    'sun': '<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>',
+    'moon': '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>',
+    'plus': '<path d="M5 12h14"/><path d="M12 5v14"/>',
+    'x': '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+    'search': '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+    'chevron-down': '<path d="m6 9 6 6 6-6"/>',
+    'chevron-right': '<path d="m9 18 6-6-6-6"/>',
+    'chevrons-up-down': '<path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/>',
+    'arrow-right': '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',
+    'arrow-up-right': '<path d="M7 7h10v10"/><path d="M7 17 17 7"/>',
+    'arrow-up-down': '<path d="m21 16-4 4-4-4"/><path d="M17 20V4"/><path d="m3 8 4-4 4 4"/><path d="M7 4v16"/>',
+    'external-link': '<path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>',
+    'layout-grid': '<rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/>',
+    'layout-dashboard': '<rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/>',
+    'square-pen': '<path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z"/>',
+    'git-fork': '<circle cx="12" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9"/><path d="M12 12v3"/>',
+    'git-commit-horizontal': '<circle cx="12" cy="12" r="3"/><line x1="3" x2="9" y1="12" y2="12"/><line x1="15" x2="21" y1="12" y2="12"/>',
+    'git-merge': '<circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/>',
+    'image': '<rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>',
+    'activity': '<path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/>',
+    'sliders-horizontal': '<line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/>',
+    'log-out': '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" x2="9" y1="12" y2="12"/>',
+    'check-circle-2': '<circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>',
+    'check-square': '<rect width="18" height="18" x="3" y="3" rx="2"/><path d="m9 12 2 2 4-4"/>',
+    'folder-plus': '<path d="M12 10v6"/><path d="M9 13h6"/><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/>',
+    'folder-open': '<path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/>',
+    'folder-kanban': '<path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/><path d="M8 10v4"/><path d="M12 10v2"/><path d="M16 10v6"/>',
+    'grip-vertical': '<circle cx="9" cy="12" r="1"/><circle cx="9" cy="5" r="1"/><circle cx="9" cy="19" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="15" cy="5" r="1"/><circle cx="15" cy="19" r="1"/>',
+    'pin': '<path d="M12 17v5"/><path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"/>',
+    'rotate-ccw': '<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/>',
+    'eye': '<path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/>',
+    'eye-off': '<path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49"/><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"/><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"/><path d="m2 2 20 20"/>',
+    'trash-2': '<path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/>',
+    'pencil': '<path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/>',
+    'copy': '<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>',
+    'download': '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/>',
+    'upload': '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/>',
+    'upload-cloud': '<path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="M12 12v9"/><path d="m16 16-4-4-4 4"/>',
+    'refresh-cw': '<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/>',
+    'list-filter': '<path d="M3 6h18"/><path d="M7 12h10"/><path d="M10 18h4"/>',
+    'list': '<path d="M3 12h.01"/><path d="M3 18h.01"/><path d="M3 6h.01"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M8 6h13"/>',
+    'list-tree': '<path d="M21 12h-8"/><path d="M21 6H8"/><path d="M21 18h-8"/><path d="M3 6v4c0 1.1.9 2 2 2h3"/><path d="M3 10v6c0 1.1.9 2 2 2h3"/>',
+    'bold': '<path d="M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7a4 4 0 0 1 0 8"/>',
+    'italic': '<line x1="19" x2="10" y1="4" y2="4"/><line x1="14" x2="5" y1="20" y2="20"/><line x1="15" x2="9" y1="4" y2="20"/>',
+    'link-2': '<path d="M9 17H7A5 5 0 0 1 7 7h2"/><path d="M15 7h2a5 5 0 1 1 0 10h-2"/><line x1="8" x2="16" y1="12" y2="12"/>',
+    'palette': '<circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/>',
+    'contrast': '<circle cx="12" cy="12" r="10"/><path d="M12 18a6 6 0 0 0 0-12v12z"/>',
+    'calendar': '<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/>',
+    'info': '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>',
+    'gauge': '<path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/>',
+    'badge-check': '<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/>',
+    'thumbs-up': '<path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/>',
+    'thumbs-down': '<path d="M17 14V2"/><path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"/>',
+    'panel-right': '<rect width="18" height="18" x="3" y="3" rx="2"/><path d="M15 3v18"/>',
+    'file-diff': '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M9 10h6"/><path d="M12 13V7"/><path d="M9 17h6"/>',
+    'file-pen-line': '<path d="m18 5-2.414-2.414A2 2 0 0 0 14.172 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2"/><path d="M21.378 12.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/><path d="M8 18h1"/>',
+    'file-edit': '<path d="M12 22h6a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v10"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10.4 12.6a2 2 0 1 1 3 3L8 21l-4 1 1-4Z"/>',
+    'square-code': '<path d="M10 9.5 8 12l2 2.5"/><path d="m14 9.5 2 2.5-2 2.5"/><rect width="18" height="18" x="3" y="3" rx="2"/>',
+    'lock-open': '<rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/>',
+    'languages': '<path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/>',
+    'blocks': '<rect width="7" height="7" x="14" y="3" rx="1"/><path d="M10 21V8a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H3"/>',
+    'square': '<rect width="18" height="18" x="3" y="3" rx="2"/>'
+  };
+
+  function toPascalCase(str) {
+    return String(str || '')
+      .split('-')
+      .filter(Boolean)
+      .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+      .join('');
+  }
+
+  function buildLucideSvgHtml(iconName, size) {
+    const s = size || 16;
+    const pascal = toPascalCase(iconName);
+    if (window.lucide && window.lucide.icons && window.lucide.icons[pascal]) {
+      const def = window.lucide.icons[pascal];
+      const children = Array.isArray(def) ? def : (def[2] || []);
+      const inner = children.map(([tag, attrs]) => {
+        const attrStr = Object.entries(attrs || {}).map(([k, v]) => `${k}="${String(v).replace(/"/g, '&quot;')}"`).join(' ');
+        return `<${tag} ${attrStr}/>`;
+      }).join('');
+      return `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${inner}</svg>`;
+    }
+    const fallback = LUCIDE_FALLBACK_PATHS[iconName] || LUCIDE_FALLBACK_PATHS['file-text'];
+    return `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${fallback}</svg>`;
+  }
+
+  function getSidebarIconsMap() {
+    try {
+      return JSON.parse(localStorage.getItem(SIDEBAR_ICONS_KEY) || '{}') || {};
+    } catch {
+      return {};
+    }
+  }
+
+  function applySidebarIcons() {
+    const map = getSidebarIconsMap();
+    document.querySelectorAll('[data-sidebar-icon-key]').forEach((el) => {
+      const key = el.getAttribute('data-sidebar-icon-key');
+      const iconName = map[key] || el.getAttribute('data-default-icon');
+      if (!iconName) return;
+      const size = Number(el.getAttribute('data-icon-size')) || 16;
+      const tmp = document.createElement('div');
+      tmp.innerHTML = buildLucideSvgHtml(iconName, size);
+      const nextSvg = tmp.firstElementChild;
+      if (nextSvg) {
+        nextSvg.setAttribute('class', el.getAttribute('class') || '');
+        nextSvg.setAttribute('data-sidebar-icon-key', key);
+        nextSvg.setAttribute('data-default-icon', el.getAttribute('data-default-icon') || iconName);
+        nextSvg.setAttribute('data-icon-size', String(size));
+        el.replaceWith(nextSvg);
+      }
+    });
+  }
+
+  function hydrateLucideElement(el) {
+    if (!el) return;
+    const iconName = el.getAttribute('data-lucide');
+    if (!iconName) return;
+    const cls = el.getAttribute('class') || '';
+    let size = Number(el.getAttribute('data-icon-size')) || 0;
+    if (!size) {
+      const m = cls.match(/text-\[(\d+)px\]/);
+      size = m ? Number(m[1]) : 18;
+    }
+    const tmp = document.createElement('div');
+    tmp.innerHTML = buildLucideSvgHtml(iconName, size);
+    const nextSvg = tmp.firstElementChild;
+    if (!nextSvg) return;
+    const cleanedCls = cls.replace(/\bmaterial-symbols-(outlined|rounded|sharp)\b/g, '').trim();
+    nextSvg.setAttribute('class', (cleanedCls ? cleanedCls + ' ' : '') + 'inline-block shrink-0');
+    nextSvg.setAttribute('data-lucide', iconName);
+    nextSvg.setAttribute('data-icon-size', String(size));
+    if (el.id) nextSvg.id = el.id;
+    if (el.hasAttribute('data-theme-toggle-icon')) nextSvg.setAttribute('data-theme-toggle-icon', '');
+    if (el.getAttribute('style')) nextSvg.setAttribute('style', el.getAttribute('style'));
+    el.replaceWith(nextSvg);
+  }
+
+  function hydrateLucideIcons(root) {
+    (root || document).querySelectorAll('[data-lucide]').forEach(hydrateLucideElement);
+  }
+
+  const savedMode = localStorage.getItem(THEME_KEY) || (document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+  applyThemeMode(savedMode);
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const storedLogo = JSON.parse(localStorage.getItem(LOGO_KEY) || '{"preset":"orange-book","custom":""}');
+    hydrateLucideIcons();
+    applyThemeMode(localStorage.getItem(THEME_KEY) || savedMode);
+    applyBrandLogo(storedLogo.preset, storedLogo.custom);
+    applySidebarIcons();
+
+    document.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const next = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
+        localStorage.setItem(THEME_KEY, next);
+        applyThemeMode(next);
+      });
+    });
+  });
+
+  window.addEventListener('storage', (e) => {
+    if (e.key === SIDEBAR_ICONS_KEY) applySidebarIcons();
+  });
+
+  window.DraftingBrand = {
+    PRESETS: LOGO_PRESETS,
+    FALLBACK_LUCIDE_ICONS: Object.keys(LUCIDE_FALLBACK_PATHS),
+    buildLucideSvgHtml,
+    hydrateLucideIcons,
+    applySidebarIcons,
+    getSidebarIcons() {
+      return getSidebarIconsMap();
+    },
+    setSidebarIcon(key, iconName) {
+      const map = getSidebarIconsMap();
+      map[key] = iconName;
+      localStorage.setItem(SIDEBAR_ICONS_KEY, JSON.stringify(map));
+      applySidebarIcons();
+    },
+    resetSidebarIcons() {
+      localStorage.removeItem(SIDEBAR_ICONS_KEY);
+      applySidebarIcons();
+    },
+    setThemeMode(mode) {
+      localStorage.setItem(THEME_KEY, mode);
+      applyThemeMode(mode);
+    },
+    toggleThemeMode() {
+      const next = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
+      localStorage.setItem(THEME_KEY, next);
+      applyThemeMode(next);
+      return next;
+    },
+    setBrandLogo(presetId, customDataUrl) {
+      const payload = { preset: presetId || 'orange-book', custom: customDataUrl || '' };
+      localStorage.setItem(LOGO_KEY, JSON.stringify(payload));
+      applyBrandLogo(payload.preset, payload.custom);
+    },
+    getState() {
+      const logo = JSON.parse(localStorage.getItem(LOGO_KEY) || '{"preset":"orange-book","custom":""}');
+      return {
+        mode: localStorage.getItem(THEME_KEY) || 'light',
+        preset: logo.preset || 'orange-book',
+        custom: logo.custom || ''
+      };
+    }
+  };
+})();
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+    @keyframes cfFadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .cf-animate-in { animation: cfFadeUp 0.28s cubic-bezier(0.2, 0, 0, 1) both; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Left Navigation Rail -->
+    <aside class="w-64 shrink-0 min-h-[1024px] bg-rail text-on-rail border-r border-rail-border flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="p-gutter-md flex flex-col gap-gutter-lg">
+        <!-- Brand & Workspace Switcher -->
+        <div class="flex items-center justify-between gap-gutter-sm px-gutter-sm py-gutter-xs rounded-md bg-rail-surface border border-rail-border">
+          <div class="flex items-center gap-gutter-sm">
+            <span data-brand-logo class="inline-flex items-center justify-center w-7 h-7 rounded-md shrink-0 overflow-hidden" style="background-color: #F38020; color: #1D1F20;">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-title text-title-md text-on-rail" data-design-text-token="title-md">Drafting Docs</span>
+              <span class="font-mono text-mono-sm text-on-rail-muted" data-design-text-token="mono-sm">docs.acme.dev</span>
+            </div>
+          </div>
+          <i data-lucide="chevrons-up-down" class="text-[18px] text-on-rail-muted" aria-hidden="true"></i>
+        </div>
+
+        <!-- WORKSPACE -->
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="px-gutter-sm font-label text-label-sm text-on-rail-muted uppercase" data-design-text-token="label-sm">WORKSPACE</span>
+          <nav aria-label="Workspace navigation" class="flex flex-col gap-gutter-xs">
+            <a href="../overview/DashboardOverview.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded-md text-on-rail-muted hover:bg-rail-surface hover:text-on-rail transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-gutter-sm">
+                <i data-lucide="layout-grid" class="text-[18px]" aria-hidden="true"></i>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Overview</span>
+              </span>
+            </a>
+            <a href="../documents/Documents.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded-md text-on-rail-muted hover:bg-rail-surface hover:text-on-rail transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-gutter-sm">
+                <i data-lucide="file-text" class="text-[18px]" aria-hidden="true"></i>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Documents</span>
+              </span>
+              <span class="font-label text-label-sm text-on-rail-muted tabular-nums" data-design-text-token="label-sm">48</span>
+            </a>
+            <a href="../folders/Folders.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded-md text-on-rail-muted hover:bg-rail-surface hover:text-on-rail transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-gutter-sm">
+                <i data-lucide="folder" class="text-[18px]" aria-hidden="true"></i>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Folders</span>
+              </span>
+              <span class="font-label text-label-sm text-on-rail-muted tabular-nums" data-design-text-token="label-sm">8</span>
+            </a>
+            <a href="../editor/PageEditor.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded-md text-on-rail-muted hover:bg-rail-surface hover:text-on-rail transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-gutter-sm">
+                <i data-lucide="square-pen" class="text-[18px]" aria-hidden="true"></i>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Editor</span>
+              </span>
+            </a>
+            <a href="../navigation/NavigationTree.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded-md text-on-rail-muted hover:bg-rail-surface hover:text-on-rail transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-gutter-sm">
+                <i data-lucide="git-fork" class="text-[18px]" aria-hidden="true"></i>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Sidebar</span>
+              </span>
+            </a>
+            <a href="../media/RepoMedia.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded-md text-on-rail-muted hover:bg-rail-surface hover:text-on-rail transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-gutter-sm">
+                <i data-lucide="image" class="text-[18px]" aria-hidden="true"></i>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Media</span>
+              </span>
+              <span class="font-label text-label-sm text-on-rail-muted tabular-nums" data-design-text-token="label-sm">12</span>
+            </a>
+          </nav>
+        </div>
+
+        <!-- REPOSITORY -->
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="px-gutter-sm font-label text-label-sm text-on-rail-muted uppercase" data-design-text-token="label-sm">REPOSITORY</span>
+          <nav aria-label="Repository navigation" class="flex flex-col gap-gutter-xs">
+            <a href="../commits/Commits.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded-md text-on-rail-muted hover:bg-rail-surface hover:text-on-rail transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-gutter-sm">
+                <i data-lucide="git-commit-horizontal" class="text-[18px]" aria-hidden="true"></i>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Commits &amp; PRs</span>
+              </span>
+              <span class="font-label text-label-sm text-on-rail-muted tabular-nums" data-design-text-token="label-sm">3</span>
+            </a>
+            <a href="../storage/Storage.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded-md text-on-rail-muted hover:bg-rail-surface hover:text-on-rail transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-gutter-sm">
+                <i data-lucide="git-branch" class="text-[18px]" aria-hidden="true"></i>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">GitHub Sync</span>
+              </span>
+            </a>
+            <a href="../analytics/Analytics.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded-md text-on-rail-muted hover:bg-rail-surface hover:text-on-rail transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-gutter-sm">
+                <i data-lucide="activity" class="text-[18px]" aria-hidden="true"></i>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Analytics</span>
+              </span>
+            </a>
+            <a href="../settings/ThemeSettings.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded-md bg-rail-active text-on-rail-active">
+              <span class="flex items-center gap-gutter-sm">
+                <i data-lucide="sliders-horizontal" class="text-[18px]" aria-hidden="true"></i>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Site Settings</span>
+              </span>
+            </a>
+          </nav>
+        </div>
+
+        <!-- DOCS SITE -->
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="px-gutter-sm font-label text-label-sm text-on-rail-muted uppercase" data-design-text-token="label-sm">DOCS SITE</span>
+          <nav aria-label="Public docs links" class="flex flex-col gap-gutter-xs">
+            <a href="../docs-home/DocsHome.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded-md text-on-rail-muted hover:bg-rail-surface hover:text-on-rail transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-gutter-sm">
+                <i data-lucide="book-open" class="text-[18px]" aria-hidden="true"></i>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Docs Reader</span>
+              </span>
+              <i data-lucide="external-link" class="text-[14px] text-on-rail-muted" aria-hidden="true"></i>
+            </a>
+            <a href="../landing/LandingPage.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded-md text-on-rail-muted hover:bg-rail-surface hover:text-on-rail transition-colors duration-state-change ease-state-change">
+              <span class="flex items-center gap-gutter-sm">
+                <i data-lucide="globe" class="text-[18px]" aria-hidden="true"></i>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Docs Landing</span>
+              </span>
+              <i data-lucide="external-link" class="text-[14px] text-on-rail-muted" aria-hidden="true"></i>
+            </a>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Rail Footer -->
+      <div class="p-gutter-md border-t border-rail-border flex flex-col gap-gutter-sm">
+        <a href="../storage/Storage.html" class="px-gutter-sm py-gutter-xs rounded-md bg-rail-surface border border-rail-border flex items-center justify-between gap-gutter-xs hover:border-on-rail-muted transition-colors duration-state-change ease-state-change">
+          <span class="flex items-center gap-2 font-label text-label-sm text-on-rail" data-design-text-token="label-sm">
+            <span class="w-2 h-2 rounded-full bg-emerald-500" aria-hidden="true"></span>
+            <span>GitHub</span>
+          </span>
+          <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Synced</span>
+        </a>
+        <div class="flex items-center justify-between gap-gutter-sm px-gutter-xs pt-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-rail-active text-on-rail-active font-label text-label-sm" data-design-text-token="label-sm">TR</span>
+            <div class="flex flex-col">
+              <span class="font-label text-label-lg text-on-rail" data-design-text-token="label-lg">Tariq Rahman</span>
+              <span class="font-body text-body-sm text-on-rail-muted" data-design-text-token="body-sm">Docs Lead</span>
+            </div>
+          </div>
+          <a href="../auth/GitHubAuth.html" aria-label="Log out" class="inline-flex items-center justify-center w-8 h-8 rounded text-on-rail-muted hover:bg-rail-surface hover:text-on-rail">
+            <i data-lucide="log-out" class="text-[18px]" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 min-w-0 flex flex-col min-h-[1024px] bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <!-- Sticky Top Bar -->
+      <header class="h-14 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg flex items-center justify-between gap-gutter-md sticky top-0 z-20">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Site &amp; Theme Settings</span>
+          <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-mono text-mono-sm" data-design-text-token="mono-sm">theme.config.json</span>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" data-theme-toggle aria-label="Toggle Light/Dark Mode" title="Toggle Light/Dark Mode" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface border border-light-outline-variant text-light-on-surface hover:border-cloudflare-orange transition-colors duration-state-change">
+            <i data-lucide="moon" data-theme-toggle-icon class="text-[18px]" aria-hidden="true"></i>
+          </button>
+          <a href="https://github.com/acme-corp/developer-docs" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub Repository" title="Open GitHub Repository" data-github-repo-link class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface border border-light-outline-variant text-light-on-surface hover:border-cloudflare-orange transition-colors duration-state-change">
+            <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>
+          </a>
+          <a href="../docs-home/DocsHome.html" class="inline-flex items-center gap-1.5 px-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-light-on-surface hover:border-light-outline transition-colors duration-state-change">
+            <i data-lucide="external-link" class="text-[16px]" aria-hidden="true"></i>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Preview Docs Site</span>
+          </a>
+          <button type="button" id="commit-theme-btn" class="inline-flex items-center gap-1.5 px-gutter-md py-gutter-sm rounded-md bg-light-primary text-light-on-primary hover:bg-deep-orange transition-colors duration-state-change">
+            <i data-lucide="git-commit-horizontal" class="text-[16px]" aria-hidden="true"></i>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Commit to main</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Workspace Content -->
+      <main class="flex-1 p-gutter-lg lg:p-gutter-xl pb-24 max-w-7xl w-full mx-auto flex flex-col gap-gutter-lg">
+        <!-- Page Intro -->
+        <section class="cf-animate-in flex flex-wrap items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Site &amp; Theme Settings</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Customize brand identity, theme polarity, typography, and documentation components synced to <code class="font-mono text-mono-sm text-light-on-surface">theme.config.json</code>.
+            </p>
+          </div>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" id="reset-defaults-btn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-on-surface hover:border-light-outline transition-colors duration-state-change">
+              <i data-lucide="rotate-ccw" class="text-[16px]" aria-hidden="true"></i>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Reset Defaults</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Category Filter Tabs -->
+        <section class="cf-animate-in flex flex-wrap items-center justify-between gap-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-sm" style="animation-delay:40ms">
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="tablist" aria-label="Settings categories">
+            <button type="button" role="tab" aria-selected="true" onclick="filterSettingsTab(&#39;all&#39;, this)" class="settings-tab px-gutter-md py-gutter-xs rounded-md bg-light-primary text-light-on-primary font-label text-label-lg transition-all">All Settings</button>
+            <button type="button" role="tab" aria-selected="false" onclick="filterSettingsTab(&#39;brand&#39;, this)" class="settings-tab px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg transition-all">Brand &amp; Domain</button>
+            <button type="button" role="tab" aria-selected="false" onclick="filterSettingsTab(&#39;theme&#39;, this)" class="settings-tab px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg transition-all">Theme &amp; Typography</button>
+            <button type="button" role="tab" aria-selected="false" onclick="filterSettingsTab(&#39;components&#39;, this)" class="settings-tab px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg transition-all">Components</button>
+            <button type="button" role="tab" aria-selected="false" onclick="filterSettingsTab(&#39;repo&#39;, this)" class="settings-tab px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg transition-all">Repository</button>
+          </div>
+          <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-600" aria-hidden="true"></span>
+            Auto-saved locally
+          </span>
+        </section>
+
+        <!-- Settings + Live Preview Grid -->
+        <div class="grid grid-cols-1 xl:grid-cols-[minmax(0,1fr)_430px] gap-gutter-lg items-start">
+          <!-- Left Controls Column -->
+          <div class="flex flex-col gap-gutter-lg">
+            <!-- 1. Brand Logo, Favicon & Domain -->
+            <section data-settings-section="brand" class="cf-animate-in rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md" style="animation-delay:60ms">
+              <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+                <div class="flex items-center gap-2">
+                  <span class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-light-primary-container/50 text-deep-orange">
+                    <i data-lucide="badge-check" class="text-[16px]" aria-hidden="true"></i>
+                  </span>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Brand Identity &amp; Favicon</h2>
+                </div>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">synced across all screens</span>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md p-gutter-md rounded-md bg-light-surface border border-light-outline-variant">
+                <div class="flex items-center gap-3">
+                  <span data-brand-logo class="inline-flex items-center justify-center w-12 h-12 rounded-lg shrink-0 overflow-hidden shadow-xs" style="background-color: #F38020; color: #1D1F20;">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                  </span>
+                  <div class="flex flex-col">
+                    <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Drafting Docs Mark</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Applied to browser favicon, landing page, docs reader &amp; admin rail</span>
+                  </div>
+                </div>
+                <label class="inline-flex items-center gap-1.5 px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-cloudflare-orange cursor-pointer transition-colors duration-state-change">
+                  <i data-lucide="upload" class="text-[16px]" aria-hidden="true"></i>
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Upload Logo / SVG</span>
+                  <input id="custom-logo-upload" type="file" accept="image/*,.svg" class="hidden">
+                </label>
+              </div>
+
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm">
+                <button type="button" data-logo-preset="orange-book" class="logo-preset-btn flex items-center gap-2 px-3 py-2 rounded-md border-2 border-cloudflare-orange bg-cloudflare-orange/10 text-light-on-surface">
+                  <span class="w-5 h-5 rounded flex items-center justify-center shrink-0" style="background-color:#F38020;color:#1D1F20;"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg></span>
+                  <span class="font-label text-label-sm truncate">Classic</span>
+                </button>
+                <button type="button" data-logo-preset="emerald-code" class="logo-preset-btn flex items-center gap-2 px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface-variant hover:text-light-on-surface">
+                  <span class="w-5 h-5 rounded flex items-center justify-center shrink-0" style="background-color:#10B981;color:#09090B;"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg></span>
+                  <span class="font-label text-label-sm truncate">Emerald</span>
+                </button>
+                <button type="button" data-logo-preset="amber-spark" class="logo-preset-btn flex items-center gap-2 px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface-variant hover:text-light-on-surface">
+                  <span class="w-5 h-5 rounded flex items-center justify-center shrink-0" style="background-color:#FAAE40;color:#1D1F20;"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"></path></svg></span>
+                  <span class="font-label text-label-sm truncate">Amber</span>
+                </button>
+                <button type="button" data-logo-preset="slate-minimal" class="logo-preset-btn flex items-center gap-2 px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface-variant hover:text-light-on-surface">
+                  <span class="w-5 h-5 rounded flex items-center justify-center shrink-0" style="background-color:#1D1F20;color:#FFFFFF;"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></span>
+                  <span class="font-label text-label-sm truncate">Slate</span>
+                </button>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Site Title</span>
+                  <input id="site-title-input" type="text" value="Drafting Docs" class="px-gutter-md py-gutter-xs rounded-md border border-light-outline-variant bg-light-surface font-body text-body-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Custom Domain <span class="text-emerald-700 font-medium">· SSL Active</span></span>
+                  <input id="site-domain-input" type="text" value="docs.acme.dev" class="px-gutter-md py-gutter-xs rounded-md border border-light-outline-variant bg-light-surface font-mono text-mono-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+              </div>
+            </section>
+
+            <!-- 2. Theme, Colors & Typography -->
+            <section data-settings-section="theme" class="cf-animate-in rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md" style="animation-delay:100ms">
+              <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+                <div class="flex items-center gap-2">
+                  <span class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-light-primary-container/50 text-deep-orange">
+                    <i data-lucide="palette" class="text-[16px]" aria-hidden="true"></i>
+                  </span>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Theme, Colors &amp; Typography</h2>
+                </div>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">theme.colors</span>
+              </div>
+
+              <!-- Theme Mode -->
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Default Color Mode</span>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                  <button type="button" data-mode="light" class="mode-btn flex flex-col gap-2 p-3 rounded-md border-2 border-cloudflare-orange bg-cloudflare-orange/10 text-light-on-surface text-left">
+                    <div class="w-full h-10 rounded border border-light-outline-variant bg-pure-white p-1.5 flex flex-col justify-between">
+                      <span class="w-10 h-1.5 rounded-full bg-cloudflare-orange"></span>
+                      <span class="w-16 h-1.5 rounded-full bg-light-outline-variant"></span>
+                    </div>
+                    <span class="flex items-center gap-1.5 font-label text-label-lg" data-design-text-token="label-lg">
+                      <i data-lucide="sun" class="text-[15px]" aria-hidden="true"></i>
+                      <span>Light Studio</span>
+                    </span>
+                  </button>
+                  <button type="button" data-mode="dark" class="mode-btn flex flex-col gap-2 p-3 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface-variant hover:text-light-on-surface text-left">
+                    <div class="w-full h-10 rounded border border-rail-border bg-rail p-1.5 flex flex-col justify-between">
+                      <span class="w-10 h-1.5 rounded-full bg-cloudflare-orange"></span>
+                      <span class="w-16 h-1.5 rounded-full bg-rail-border"></span>
+                    </div>
+                    <span class="flex items-center gap-1.5 font-label text-label-lg" data-design-text-token="label-lg">
+                      <i data-lucide="moon" class="text-[15px]" aria-hidden="true"></i>
+                      <span>Dark Docs</span>
+                    </span>
+                  </button>
+                  <button type="button" data-mode="system" class="mode-btn flex flex-col gap-2 p-3 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface-variant hover:text-light-on-surface text-left">
+                    <div class="w-full h-10 rounded border border-light-outline-variant overflow-hidden flex">
+                      <div class="w-1/2 bg-pure-white p-1.5 flex flex-col justify-between">
+                        <span class="w-5 h-1.5 rounded-full bg-cloudflare-orange"></span>
+                      </div>
+                      <div class="w-1/2 bg-rail p-1.5 flex flex-col justify-between">
+                        <span class="w-5 h-1.5 rounded-full bg-rail-border"></span>
+                      </div>
+                    </div>
+                    <span class="flex items-center gap-1.5 font-label text-label-lg" data-design-text-token="label-lg">
+                      <i data-lucide="contrast" class="text-[15px]" aria-hidden="true"></i>
+                      <span>System Auto</span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Primary Accent -->
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Primary Accent Color</span>
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <button type="button" data-accent="orange" class="accent-btn inline-flex items-center gap-2 px-3 py-2 rounded-md border-2 border-cloudflare-orange bg-light-surface-container-lowest text-light-on-surface">
+                    <span class="w-4 h-4 rounded-full bg-cloudflare-orange"></span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Cloudflare Orange</span>
+                  </button>
+                  <button type="button" data-accent="amber" class="accent-btn inline-flex items-center gap-2 px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-on-surface">
+                    <span class="w-4 h-4 rounded-full bg-warm-amber"></span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Warm Amber</span>
+                  </button>
+                  <button type="button" data-accent="emerald" class="accent-btn inline-flex items-center gap-2 px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-on-surface">
+                    <span class="w-4 h-4 rounded-full bg-success"></span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Emerald</span>
+                  </button>
+                  <button type="button" data-accent="ocean" class="accent-btn inline-flex items-center gap-2 px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-on-surface">
+                    <span class="w-4 h-4 rounded-full bg-info"></span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Ocean Blue</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Typography & Code Theme -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs border-t border-light-outline-variant">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Font Pairing</span>
+                  <select id="font-pair-select" class="px-gutter-md py-gutter-xs rounded-md border border-light-outline-variant bg-light-surface font-body text-body-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option value="redhat-instrument">Red Hat Text + Instrument Sans</option>
+                    <option value="inter-geist">Inter + Geist Sans</option>
+                    <option value="plusjakarta-ibm">Plus Jakarta Sans + IBM Plex</option>
+                  </select>
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Code Block Theme</span>
+                  <select id="code-theme-select" class="px-gutter-md py-gutter-xs rounded-md border border-light-outline-variant bg-light-surface font-body text-body-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option value="github-dark">GitHub Dark / Light</option>
+                    <option value="vitesse">Vitesse Dual</option>
+                    <option value="one-dark-pro">One Dark Pro</option>
+                  </select>
+                </label>
+              </div>
+            </section>
+
+            <!-- 3. Buttons & Corner Radius -->
+            <section data-settings-section="components" class="cf-animate-in rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md" style="animation-delay:140ms">
+              <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+                <div class="flex items-center gap-2">
+                  <span class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-light-primary-container/50 text-deep-orange">
+                    <i data-lucide="square" class="text-[16px]" aria-hidden="true"></i>
+                  </span>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Buttons &amp; Box Corners</h2>
+                </div>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">theme.shapes</span>
+              </div>
+
+              <!-- Box Corner Radius -->
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Card &amp; Box Corner Radius</span>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm">
+                  <button type="button" data-radius="8px" class="radius-btn px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg">Subtle (8px)</button>
+                  <button type="button" data-radius="14px" class="radius-btn px-3 py-2 rounded-md border-2 border-cloudflare-orange bg-cloudflare-orange/10 text-light-on-surface font-label text-label-lg">Rounded (14px)</button>
+                  <button type="button" data-radius="18px" class="radius-btn px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg">Soft (18px)</button>
+                  <button type="button" data-radius="24px" class="radius-btn px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg">Extra (24px)</button>
+                </div>
+              </div>
+
+              <!-- Button Style -->
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Primary Button Style</span>
+                <div class="grid grid-cols-3 gap-gutter-sm">
+                  <button type="button" data-btnstyle="solid" class="btnstyle-btn px-3 py-2 rounded-md border-2 border-cloudflare-orange bg-cloudflare-orange/10 text-light-on-surface font-label text-label-lg">Solid CTA</button>
+                  <button type="button" data-btnstyle="soft" class="btnstyle-btn px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg">Soft Tinted</button>
+                  <button type="button" data-btnstyle="pill" class="btnstyle-btn px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg">Full Pill</button>
+                </div>
+              </div>
+            </section>
+
+            <!-- 4. Docs Site Components -->
+            <section data-settings-section="components" class="cf-animate-in rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md" style="animation-delay:180ms">
+              <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+                <div class="flex items-center gap-2">
+                  <span class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-light-primary-container/50 text-deep-orange">
+                    <i data-lucide="blocks" class="text-[16px]" aria-hidden="true"></i>
+                  </span>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Docs Site Components</h2>
+                </div>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">theme.components</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                <label class="flex items-center justify-between gap-3 p-3 rounded-md border border-light-outline-variant bg-light-surface hover:border-cloudflare-orange/50 cursor-pointer transition-colors">
+                  <span class="flex flex-col">
+                    <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Ask AI Assistant</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Header AI button on docs pages</span>
+                  </span>
+                  <input type="checkbox" checked data-toggle="ask-ai" class="comp-toggle rounded text-cloudflare-orange focus:ring-cloudflare-orange">
+                </label>
+
+                <label class="flex items-center justify-between gap-3 p-3 rounded-md border border-light-outline-variant bg-light-surface hover:border-cloudflare-orange/50 cursor-pointer transition-colors">
+                  <span class="flex flex-col">
+                    <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Copy Markdown</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">One-click raw .mdx copy button</span>
+                  </span>
+                  <input type="checkbox" checked data-toggle="copy-md" class="comp-toggle rounded text-cloudflare-orange focus:ring-cloudflare-orange">
+                </label>
+
+                <label class="flex items-center justify-between gap-3 p-3 rounded-md border border-light-outline-variant bg-light-surface hover:border-cloudflare-orange/50 cursor-pointer transition-colors">
+                  <span class="flex flex-col">
+                    <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">On This Page TOC</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Right-hand sticky heading index</span>
+                  </span>
+                  <input type="checkbox" checked data-toggle="toc" class="comp-toggle rounded text-cloudflare-orange focus:ring-cloudflare-orange">
+                </label>
+
+                <label class="flex items-center justify-between gap-3 p-3 rounded-md border border-light-outline-variant bg-light-surface hover:border-cloudflare-orange/50 cursor-pointer transition-colors">
+                  <span class="flex flex-col">
+                    <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Page Feedback</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Good / Bad rating at bottom</span>
+                  </span>
+                  <input type="checkbox" checked data-toggle="feedback" class="comp-toggle rounded text-cloudflare-orange focus:ring-cloudflare-orange">
+                </label>
+              </div>
+            </section>
+
+            <!-- 5. GitHub Repository Link -->
+            <section data-settings-section="repo" class="cf-animate-in rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md" style="animation-delay:220ms">
+              <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+                <div class="flex items-center gap-2">
+                  <span class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface">
+                    <i data-lucide="git-branch" class="text-[16px]" aria-hidden="true"></i>
+                  </span>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">GitHub Repository Link</h2>
+                </div>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">repo.origin</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Target URL opened by the GitHub icon across the admin panel and &#34;Edit on GitHub&#34; footer links.</p>
+              <div class="flex items-center gap-gutter-sm">
+                <input id="github-repo-url-input" type="url" value="https://github.com/acme-corp/developer-docs" placeholder="https://github.com/org/repo" aria-label="GitHub Repository URL" class="flex-1 min-w-0 px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface font-mono text-mono-sm text-light-on-surface focus:border-cloudflare-orange focus:ring-cloudflare-orange">
+                <button type="button" id="save-repo-url-btn" class="inline-flex items-center gap-1.5 px-gutter-md py-2 rounded-md bg-light-primary text-light-on-primary hover:bg-deep-orange transition-colors duration-state-change shrink-0">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Save Link</span>
+                </button>
+              </div>
+            </section>
+          </div>
+
+          <!-- Right Column: Browser-Framed Live Component Preview -->
+          <aside class="sticky top-20 flex flex-col gap-gutter-md">
+            <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+              <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">LIVE DOCS PREVIEW</span>
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Synced</span>
+              </div>
+
+              <div class="p-gutter-md flex flex-col gap-gutter-md">
+                <!-- Mini Browser Frame -->
+                <div id="preview-surface" class="rounded-lg border border-light-outline-variant bg-light-surface overflow-hidden flex flex-col transition-colors duration-state-change">
+                  <!-- Browser Chrome Bar -->
+                  <div class="px-3 py-2 bg-light-surface-container-low border-b border-light-outline-variant flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-1.5">
+                      <span class="w-2.5 h-2.5 rounded-full bg-red-400/80"></span>
+                      <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                      <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
+                    </div>
+                    <div class="flex items-center gap-1.5 px-2.5 py-0.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-[11px] font-mono text-light-on-surface-variant">
+                      <span id="preview-favicon" data-brand-logo class="w-3.5 h-3.5 rounded-sm inline-flex items-center justify-center shrink-0 overflow-hidden" style="background-color: #F38020; color: #1D1F20;">
+                        <svg viewBox="0 0 24 24" width="9" height="9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                      </span>
+                      <span id="preview-domain-label">docs.acme.dev</span>
+                    </div>
+                    <span class="w-8"></span>
+                  </div>
+
+                  <div class="p-gutter-md flex flex-col gap-gutter-md">
+                    <!-- Preview Top Row -->
+                    <div class="flex items-center justify-between gap-2">
+                      <div class="flex items-center gap-2">
+                        <span id="preview-logo" data-brand-logo class="w-6 h-6 rounded flex items-center justify-center shrink-0 overflow-hidden" style="background-color: #F38020; color: #1D1F20;">
+                          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                        </span>
+                        <span id="preview-site-title" class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Drafting Docs</span>
+                      </div>
+                      <span id="preview-ask-ai" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm">
+                        <i data-lucide="sparkles" class="text-[13px] text-orange-700" aria-hidden="true"></i>
+                        <span>Ask AI</span>
+                      </span>
+                    </div>
+
+                    <!-- Preview Card -->
+                    <div id="preview-card" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col gap-2">
+                      <div class="flex items-start justify-between gap-2">
+                        <div class="flex flex-col gap-1">
+                          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Quick Start Guide</span>
+                          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                            Connect your GitHub repository and publish MDX pages in seconds.
+                          </p>
+                        </div>
+                        <div id="preview-toc" class="hidden sm:flex flex-col gap-1 pl-3 border-l border-light-outline-variant shrink-0 text-[10px] font-label text-light-on-surface-variant">
+                          <span class="text-light-on-surface">On this page</span>
+                          <span>Installation</span>
+                          <span>First Commit</span>
+                        </div>
+                      </div>
+                      <div class="flex flex-wrap items-center gap-2 pt-1">
+                        <button type="button" id="preview-cta" class="px-3 py-1.5 rounded-md bg-cloudflare-orange text-light-on-primary font-label text-label-sm">Get Started</button>
+                        <button type="button" id="preview-copy-md" class="px-3 py-1.5 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-sm">Copy Markdown</button>
+                      </div>
+                      <div id="preview-feedback" class="pt-2 mt-1 border-t border-light-outline-variant flex items-center justify-between text-[11px] font-label text-light-on-surface-variant">
+                        <span>Was this page helpful?</span>
+                        <span class="inline-flex items-center gap-1.5">
+                          <span class="px-1.5 py-0.5 rounded border border-light-outline-variant">Good</span>
+                          <span class="px-1.5 py-0.5 rounded border border-light-outline-variant">Bad</span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Preview Config JSON -->
+                <div class="rounded-md bg-light-surface border border-light-outline-variant overflow-hidden">
+                  <div class="px-3 py-1.5 border-b border-light-outline-variant flex items-center justify-between">
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">theme.config.json</span>
+                    <button type="button" id="copy-json-btn" class="inline-flex items-center gap-1 font-label text-label-sm text-orange-700 hover:underline">
+                      <i data-lucide="copy" class="text-[12px]" aria-hidden="true"></i>
+                      <span>Copy</span>
+                    </button>
+                  </div>
+                  <div class="p-3 font-mono text-mono-sm text-light-on-surface overflow-x-auto">
+                    <pre id="preview-json">{
+  &#34;logo&#34;: &#34;orange-book&#34;,
+  &#34;mode&#34;: &#34;light&#34;,
+  &#34;accent&#34;: &#34;orange&#34;,
+  &#34;radius&#34;: &#34;14px&#34;,
+  &#34;button&#34;: &#34;solid&#34;
+}</pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="settings-toast" hidden class="fixed bottom-6 right-6 z-50 px-gutter-md py-gutter-sm rounded-md bg-dark-charcoal text-pure-white font-label text-label-lg shadow-lg cf-animate-in">
+    Committed theme.config.json to main
+  </div>
+
+  <script>
+    function filterSettingsTab(tab, btn) {
+      document.querySelectorAll('.settings-tab').forEach((b) => {
+        b.setAttribute('aria-selected', 'false');
+        b.className = 'settings-tab px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg transition-all';
+      });
+      if (btn) {
+        btn.setAttribute('aria-selected', 'true');
+        btn.className = 'settings-tab px-gutter-md py-gutter-xs rounded-md bg-light-primary text-light-on-primary font-label text-label-lg transition-all';
+      }
+      document.querySelectorAll('[data-settings-section]').forEach((sec) => {
+        sec.hidden = tab !== 'all' && sec.dataset.settingsSection !== tab;
+      });
+    }
+
+    (function () {
+      const brandState = window.DraftingBrand ? window.DraftingBrand.getState() : { mode: 'light', preset: 'orange-book', custom: '' };
+      const state = {
+        logo: brandState.preset || 'orange-book',
+        mode: brandState.mode || 'light',
+        accent: 'orange',
+        fonts: 'redhat-instrument',
+        codeTheme: 'github-dark',
+        radius: '14px',
+        button: 'solid'
+      };
+      const accentHex = {
+        orange: { bg: '#F38020', text: '#1D1F20' },
+        amber: { bg: '#FAAE40', text: '#1D1F20' },
+        emerald: { bg: '#10B981', text: '#09090B' },
+        ocean: { bg: '#0EA5E9', text: '#09090B' }
+      };
+      const previewSurface = document.getElementById('preview-surface');
+      const previewCard = document.getElementById('preview-card');
+      const previewCta = document.getElementById('preview-cta');
+      const previewJson = document.getElementById('preview-json');
+      const previewAskAi = document.getElementById('preview-ask-ai');
+      const previewCopyMd = document.getElementById('preview-copy-md');
+      const previewToc = document.getElementById('preview-toc');
+      const previewFeedback = document.getElementById('preview-feedback');
+      const toast = document.getElementById('settings-toast');
+
+      function showToast(msg) {
+        if (!toast) return;
+        toast.textContent = msg;
+        toast.hidden = false;
+        clearTimeout(window.__settingsToastTimer);
+        window.__settingsToastTimer = setTimeout(() => { toast.hidden = true; }, 2200);
+      }
+
+      function renderPreview() {
+        previewCard.style.borderRadius = state.radius;
+        previewSurface.style.borderRadius = state.radius;
+        previewCta.style.borderRadius = state.button === 'pill' ? '9999px' : state.radius;
+        const colors = accentHex[state.accent] || accentHex.orange;
+        if (state.button === 'soft') {
+          previewCta.style.backgroundColor = colors.bg + '22';
+          previewCta.style.color = '#1D1F20';
+          previewCta.style.border = '1px solid ' + colors.bg;
+        } else {
+          previewCta.style.backgroundColor = colors.bg;
+          previewCta.style.color = colors.text;
+          previewCta.style.border = 'none';
+        }
+        previewJson.textContent = JSON.stringify(state, null, 2);
+      }
+
+      function syncModeButtons(activeMode) {
+        document.querySelectorAll('.mode-btn').forEach((b) => {
+          const isMatch = b.dataset.mode === activeMode;
+          b.className = isMatch
+            ? 'mode-btn flex flex-col gap-2 p-3 rounded-md border-2 border-cloudflare-orange bg-cloudflare-orange/10 text-light-on-surface text-left'
+            : 'mode-btn flex flex-col gap-2 p-3 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface-variant hover:text-light-on-surface text-left';
+        });
+      }
+
+      function syncLogoButtons(activePreset) {
+        document.querySelectorAll('.logo-preset-btn').forEach((b) => {
+          const isMatch = b.dataset.logoPreset === activePreset;
+          b.className = isMatch
+            ? 'logo-preset-btn flex items-center gap-2 px-3 py-2 rounded-md border-2 border-cloudflare-orange bg-cloudflare-orange/10 text-light-on-surface'
+            : 'logo-preset-btn flex items-center gap-2 px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface-variant hover:text-light-on-surface';
+        });
+      }
+
+      syncModeButtons(state.mode);
+      syncLogoButtons(state.logo);
+      renderPreview();
+
+      document.querySelectorAll('.logo-preset-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.logo = btn.dataset.logoPreset;
+          syncLogoButtons(state.logo);
+          if (window.DraftingBrand) window.DraftingBrand.setBrandLogo(state.logo, '');
+          renderPreview();
+          showToast('Brand logo & favicon updated across site');
+        });
+      });
+
+      const customLogoInput = document.getElementById('custom-logo-upload');
+      if (customLogoInput) {
+        customLogoInput.addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            state.logo = 'custom';
+            syncLogoButtons('');
+            if (window.DraftingBrand) window.DraftingBrand.setBrandLogo('custom', String(reader.result || ''));
+            renderPreview();
+            showToast('Custom logo & favicon applied');
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      const siteTitleInput = document.getElementById('site-title-input');
+      const siteDomainInput = document.getElementById('site-domain-input');
+      if (siteTitleInput) {
+        siteTitleInput.addEventListener('input', () => {
+          const el = document.getElementById('preview-site-title');
+          if (el) el.textContent = siteTitleInput.value || 'Drafting Docs';
+        });
+      }
+      if (siteDomainInput) {
+        siteDomainInput.addEventListener('input', () => {
+          const el = document.getElementById('preview-domain-label');
+          if (el) el.textContent = siteDomainInput.value || 'docs.acme.dev';
+        });
+      }
+
+      const fontPairSelect = document.getElementById('font-pair-select');
+      const codeThemeSelect = document.getElementById('code-theme-select');
+      if (fontPairSelect) {
+        fontPairSelect.addEventListener('change', () => {
+          state.fonts = fontPairSelect.value;
+          renderPreview();
+        });
+      }
+      if (codeThemeSelect) {
+        codeThemeSelect.addEventListener('change', () => {
+          state.codeTheme = codeThemeSelect.value;
+          renderPreview();
+        });
+      }
+
+      document.querySelectorAll('.mode-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.mode = btn.dataset.mode;
+          syncModeButtons(state.mode);
+          if (window.DraftingBrand) window.DraftingBrand.setThemeMode(state.mode);
+          renderPreview();
+          showToast('Color mode set to ' + state.mode);
+        });
+      });
+
+      document.querySelectorAll('.accent-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.accent = btn.dataset.accent;
+          document.querySelectorAll('.accent-btn').forEach((b) => {
+            b.classList.remove('border-2', 'border-cloudflare-orange');
+            b.classList.add('border', 'border-light-outline-variant');
+          });
+          btn.classList.remove('border', 'border-light-outline-variant');
+          btn.classList.add('border-2', 'border-cloudflare-orange');
+          renderPreview();
+        });
+      });
+
+      document.querySelectorAll('.radius-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.radius = btn.dataset.radius;
+          document.querySelectorAll('.radius-btn').forEach((b) => {
+            b.className = 'radius-btn px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg';
+          });
+          btn.className = 'radius-btn px-3 py-2 rounded-md border-2 border-cloudflare-orange bg-cloudflare-orange/10 text-light-on-surface font-label text-label-lg';
+          renderPreview();
+        });
+      });
+
+      document.querySelectorAll('.btnstyle-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.button = btn.dataset.btnstyle;
+          document.querySelectorAll('.btnstyle-btn').forEach((b) => {
+            b.className = 'btnstyle-btn px-3 py-2 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg';
+          });
+          btn.className = 'btnstyle-btn px-3 py-2 rounded-md border-2 border-cloudflare-orange bg-cloudflare-orange/10 text-light-on-surface font-label text-label-lg';
+          renderPreview();
+        });
+      });
+
+      document.querySelectorAll('.comp-toggle').forEach((cb) => {
+        cb.addEventListener('change', () => {
+          if (cb.dataset.toggle === 'ask-ai' && previewAskAi) previewAskAi.hidden = !cb.checked;
+          if (cb.dataset.toggle === 'copy-md' && previewCopyMd) previewCopyMd.hidden = !cb.checked;
+          if (cb.dataset.toggle === 'toc' && previewToc) previewToc.hidden = !cb.checked;
+          if (cb.dataset.toggle === 'feedback' && previewFeedback) previewFeedback.hidden = !cb.checked;
+        });
+      });
+
+      const copyJsonBtn = document.getElementById('copy-json-btn');
+      if (copyJsonBtn) {
+        copyJsonBtn.addEventListener('click', () => {
+          showToast('Copied theme.config.json to clipboard');
+        });
+      }
+
+      const resetBtn = document.getElementById('reset-defaults-btn');
+      if (resetBtn) {
+        resetBtn.addEventListener('click', () => {
+          state.logo = 'orange-book';
+          state.mode = 'light';
+          state.accent = 'orange';
+          state.fonts = 'redhat-instrument';
+          state.codeTheme = 'github-dark';
+          state.radius = '14px';
+          state.button = 'solid';
+          syncModeButtons('light');
+          syncLogoButtons('orange-book');
+          if (window.DraftingBrand) {
+            window.DraftingBrand.setThemeMode('light');
+            window.DraftingBrand.setBrandLogo('orange-book', '');
+          }
+          renderPreview();
+          showToast('Reset to Drafting Docs defaults');
+        });
+      }
+
+      const repoInput = document.getElementById('github-repo-url-input');
+      const savedRepoUrl = localStorage.getItem('drafting_github_repo_url');
+      if (savedRepoUrl && repoInput) {
+        repoInput.value = savedRepoUrl;
+        document.querySelectorAll('[data-github-repo-link]').forEach((el) => { el.href = savedRepoUrl; });
+      }
+
+      document.getElementById('save-repo-url-btn').addEventListener('click', () => {
+        const nextUrl = (repoInput.value || '').trim();
+        if (!nextUrl) return;
+        localStorage.setItem('drafting_github_repo_url', nextUrl);
+        document.querySelectorAll('[data-github-repo-link]').forEach((el) => { el.href = nextUrl; });
+        showToast('GitHub repository link updated');
+      });
+
+      document.getElementById('commit-theme-btn').addEventListener('click', () => {
+        showToast('Committed theme.config.json to main');
+      });
+    })();
+  </script>
+
+
+</body></html>

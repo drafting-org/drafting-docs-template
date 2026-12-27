@@ -1,0 +1,45 @@
+---
+title: "Documents API"
+description: "REST endpoints to list, inspect, create, update, and delete real MDX documentation files."
+category: "api-reference"
+status: "published"
+author: "Arman Hossen"
+updatedAt: "2026-12-24"
+tags: ["api", "crud", "rest"]
+order: 2
+---
+
+# Documents API
+
+Manage MDX documents programmatically via the `/api/docs` Route Handlers.
+
+## Endpoints
+
+| Method | Path | Description |
+| :--- | :--- | :--- |
+| `GET` | `/api/docs` | List all MDX documents with parsed metrics and optional `?status=`, `?folder=`, or `?q=` filters |
+| `POST` | `/api/docs` | Create a new `.mdx` file with validated frontmatter and body |
+| `GET` | `/api/docs/[folder]/[slug]` | Retrieve a single document including raw MDX body and extracted table of contents |
+| `PUT` | `/api/docs/[folder]/[slug]` | Update frontmatter fields and MDX content on disk |
+| `DELETE` | `/api/docs/[folder]/[slug]` | Remove an `.mdx` file from `content/docs/` |
+
+## Create Example
+
+```bash
+curl -X POST http://localhost:3000/api/docs \
+  -H "Content-Type: application/json" \
+  -d '{
+    "folder": "guides",
+    "slug": "rate-limits",
+    "title": "API Rate Limits",
+    "description": "Understand burst and sustained quotas.",
+    "status": "draft",
+    "author": "Arman Hossen",
+    "tags": ["api", "limits"],
+    "content": "# API Rate Limits\n\nDefault limit is 120 requests per minute."
+  }'
+```
+
+## Response Payload
+
+Responses include computed `wordCount`, `readingMinutes`, `headingCount`, `codeBlockCount`, and `linkCount` fields calculated directly from the saved MDX body.

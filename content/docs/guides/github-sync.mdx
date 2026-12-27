@@ -1,0 +1,40 @@
+---
+title: "GitHub Sync Workflow"
+description: "Branch strategy, pull request reviews, and commit inspection for Git-backed documentation teams."
+category: "guides"
+status: "published"
+author: "Arman Hossen"
+updatedAt: "2026-12-14"
+tags: ["github", "git", "workflow"]
+order: 4
+---
+
+# GitHub Sync Workflow
+
+Because Drafting Docs stores every page as plain text inside `content/docs/`, your team inherits full Git version history, pull request diffs, code owner approvals, and instant rollbacks.
+
+## Recommended Branching Model
+
+- `main` — Production docs branch synced with your deployed portal.
+- `docs/<topic>` — Short-lived feature branches for new guides or API updates.
+- Pull requests — Require one peer review from technical writing or engineering before merging.
+
+## Inspecting Commits
+
+The `/commits` view reads the repository's real Git log directly on the server when Git metadata is available, paired with a modification timeline across all `.mdx` files on disk.
+
+```bash
+git checkout -b docs/api-pagination
+git add content/docs/api-reference/documents-api.mdx
+git commit -m "docs: document cursor pagination parameters"
+git push origin docs/api-pagination
+```
+
+## Content Review States
+
+Use the frontmatter `status` field to track progress inside pull requests:
+
+1. Start new pages as `draft`.
+2. Promote to `in-review` when opening a pull request.
+3. Set to `published` before merging into `main`.
+4. Mark obsolete guides as `archived` rather than deleting referenced URLs.

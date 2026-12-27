@@ -1,0 +1,34 @@
+---
+title: "Introduction to Drafting Docs"
+description: "Overview of the Git-backed MDX documentation workspace, live reader, and real-time content analytics."
+category: "getting-started"
+status: "published"
+author: "Arman Hossen"
+updatedAt: "2026-12-20"
+tags: ["overview", "architecture", "mdx"]
+order: 1
+---
+
+# Introduction to Drafting Docs
+
+Drafting Docs is a Next.js App Router documentation platform built directly on top of MDX files committed to your repository. Every page in this portal is parsed straight from `content/docs`, which means the overview dashboard, analytics charts, sidebar navigation, and public reader always reflect the exact state of your documentation tree.
+
+## Core Principles
+
+- **Repository as source of truth** — Documents live as plain `.mdx` files with YAML frontmatter rather than opaque database rows.
+- **Zero drift analytics** — Document totals, word counts, status ratios, code block density, and author contributions are computed from the files on disk.
+- **Safe rendering pipeline** — Markdown and MDX elements are rendered as structured React components without raw HTML injection.
+- **Fast editing workflow** — Create, update, organize, and preview documentation from a single split-pane workspace.
+
+## What You Can Manage
+
+| Module | Source File | Purpose |
+| :--- | :--- | :--- |
+| Documents | `content/docs/**/*.mdx` | Full CRUD for technical guides and reference pages |
+| Sidebar Tree | `content/sidebar.json` | Curated navigation groups and reading order |
+| Site Settings | `content/site-settings.json` | Branding, repository metadata, and theme defaults |
+| Media Library | `public/media/*` | Validated diagrams and image assets |
+
+## Next Steps
+
+Continue to [Installation](/docs/getting-started/installation) to set up a local workspace, or open the [Quickstart](/docs/getting-started/quickstart) to publish your first MDX document in under five minutes.

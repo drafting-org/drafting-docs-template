@@ -1,0 +1,34 @@
+---
+title: "Analytics API"
+description: "Server-computed repository metrics powering overview KPI cards, timeline graphs, and quality checks."
+category: "api-reference"
+status: "published"
+author: "Nadia Karim"
+updatedAt: "2026-12-25"
+tags: ["api", "analytics", "metrics"]
+order: 4
+---
+
+# Analytics API
+
+The `GET /api/analytics` endpoint scans `content/docs/` on the server and returns a complete, live snapshot with zero hardcoded placeholder figures.
+
+## Returned Sections
+
+- `totals` — Document count, status counts, total words, average words, reading minutes, code blocks, headings, links, and folder count.
+- `statusBreakdown` — Distribution array used by the Status donut chart.
+- `folderStats` — Per-folder document and word totals powering the Folder bar chart.
+- `timeline` — Date-grouped update counts and word volume powering the Growth & Activity area chart.
+- `contentStructure` — Aggregate counts for headings, code blocks, tables, lists, and internal/external links.
+- `authors` — Per-author document counts and total words authored.
+- `healthChecks` — Real audit findings for missing descriptions, missing tags, short drafts, and stale documents.
+
+## Query Parameters
+
+Pass `?days=30`, `?days=90`, or `?days=365` to filter the timeline window cleanly while retaining full repository totals.
+
+```typescript
+const res = await fetch('/api/analytics?days=30');
+const snapshot = await res.json();
+console.log(snapshot.totals.totalDocs, snapshot.totals.totalWords);
+```

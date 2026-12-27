@@ -1,0 +1,43 @@
+---
+title: "Project Structure"
+description: "Directory layout explaining where Next.js App Router pages, reusable TypeScript components, and MDX content live."
+category: "getting-started"
+status: "published"
+author: "Tariq Rahman"
+updatedAt: "2026-12-12"
+tags: ["architecture", "typescript", "folders"]
+order: 4
+---
+
+# Project Structure
+
+The codebase separates presentation components, server data loaders, API routes, and markdown content into predictable directories.
+
+## Directory Tree
+
+```text
+drafting-docs/
+├── content/
+│   ├── docs/               # Source .mdx documentation files
+│   ├── sidebar.json        # Navigation tree definition
+│   └── site-settings.json  # Workspace configuration
+├── src/
+│   ├── app/                # Next.js App Router pages & API handlers
+│   ├── components/         # Pure TypeScript UI, layout, chart & MDX modules
+│   ├── lib/                # Server store, parser & formatting helpers
+│   └── types/              # Strict shared TypeScript interfaces
+└── public/
+    └── media/              # Uploaded image & SVG documentation assets
+```
+
+## Separation of Responsibilities
+
+| Layer | Responsibility |
+| :--- | :--- |
+| `src/types/docs.ts` | Defines document, folder, sidebar, analytics, and settings interfaces |
+| `src/lib/docs-store.ts` | Safely reads and writes files strictly inside `content/` and computes metrics |
+| `src/lib/markdown.ts` | Parses MDX frontmatter blocks, headings, code fences, tables, and TOC links |
+| `src/components/charts/` | Typed Recharts wrappers styled for light and dark themes |
+| `src/components/mdx/` | Safe React element renderer with copy-to-clipboard code blocks |
+
+This structure ensures UI components stay pure, reusable, and completely free of hardcoded mock datasets.

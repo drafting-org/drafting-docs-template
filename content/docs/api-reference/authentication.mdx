@@ -1,0 +1,40 @@
+---
+title: "API Authentication"
+description: "Security boundaries, request validation, and safe file-path resolution for Drafting Docs endpoints."
+category: "api-reference"
+status: "published"
+author: "Samir Ahmed"
+updatedAt: "2026-12-17"
+tags: ["api", "security", "validation"]
+order: 1
+---
+
+# API Authentication & Safety
+
+All Next.js Route Handlers validate incoming payloads with **Zod** and normalize file slugs so every disk read or write remains confined strictly inside `content/` or `public/media/`.
+
+## Request Validation Rules
+
+- Slugs must match safe alphanumeric segments separated by forward slashes.
+- Resolved paths are checked with `resolved.startsWith(baseDir + path.sep)` to reject path traversal attempts.
+- Frontmatter statuses are restricted to `published`, `in-review`, `draft`, or `archived`.
+- Media uploads allow only safe image extensions and enforce a `5 MB` size ceiling.
+
+## Error Format
+
+Every endpoint returns structured JSON errors with an appropriate HTTP status code:
+
+```json
+{
+  "error": "Document slug already exists.",
+  "code": "CONFLICT"
+}
+```
+
+| Status | Meaning |
+| :--- | :--- |
+| `200` | Request succeeded |
+| `201` | Document, folder, or media file created |
+| `400` | Payload or slug failed validation |
+| `404` | Requested document or asset not found |
+| `409` | Target document or folder already exists |

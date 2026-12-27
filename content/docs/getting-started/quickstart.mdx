@@ -1,0 +1,51 @@
+---
+title: "Quickstart Guide"
+description: "Create your first MDX page, register it in the sidebar, and verify it in the analytics dashboard."
+category: "getting-started"
+status: "published"
+author: "Tariq Rahman"
+updatedAt: "2026-12-22"
+tags: ["quickstart", "tutorial", "workflow"]
+order: 3
+---
+
+# Quickstart Guide
+
+Follow this short guide to publish a new documentation page and confirm that metrics update automatically across the dashboard.
+
+## 1. Create an MDX File
+
+You can create a document using the split-pane editor at `/editor` or by writing a file directly under `content/docs/<folder>/<slug>.mdx`:
+
+```mdx
+---
+title: "Webhook Retries"
+description: "Handle exponential backoff and idempotency keys for webhook events."
+category: "guides"
+status: "in-review"
+author: "Arman Hossen"
+updatedAt: "2026-12-22"
+tags: ["webhooks", "reliability"]
+---
+
+# Webhook Retries
+
+Always verify the request signature before acknowledging delivery.
+```
+
+## 2. Add It to the Sidebar
+
+Navigate to `/sidebar` to append the new page to a navigation group. Reordering groups updates `content/sidebar.json` immediately and changes both the public reader sidebar and the previous/next pagination links.
+
+## 3. Review Content Metrics
+
+Open `/dashboard` or `/analytics` to confirm:
+
+1. Total documents incremented by `1`.
+2. Word count and reading time recalculated for the target folder.
+3. The status chart reflects `published`, `in-review`, `draft`, or `archived`.
+4. Content health checks verify frontmatter description, tags, and minimum length.
+
+## Ready to Publish
+
+Once reviewed, switch the document status from `in-review` to `published` inside the editor and save.

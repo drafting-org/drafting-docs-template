@@ -1,0 +1,42 @@
+---
+title: "Sidebar Navigation"
+description: "Organize groups, reorder documentation pages, and keep sidebar.json synchronized with real slugs."
+category: "guides"
+status: "published"
+author: "Nadia Karim"
+updatedAt: "2026-12-16"
+tags: ["navigation", "sidebar", "json"]
+order: 2
+---
+
+# Sidebar Navigation
+
+The left navigation tree inside the public docs reader is driven by `content/sidebar.json`. Rather than coupling navigation strictly to alphabetical filenames, you can curate exact reading order and group titles.
+
+## Example Configuration
+
+```json
+{
+  "groups": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "items": [
+        { "label": "Introduction", "slug": "getting-started/introduction" },
+        { "label": "Installation", "slug": "getting-started/installation" }
+      ]
+    }
+  ]
+}
+```
+
+## Best Practices
+
+1. Keep top-level groups between **3 and 6** for scannability.
+2. Aim for concise item labels (`1–3` words) so links stay on a single line.
+3. Verify every slug points to an existing file in `content/docs/`; broken slugs are flagged in the Sidebar Builder.
+4. Place release notes and changelogs in the bottom group so onboarding guides stay prominent.
+
+## Visual Management
+
+Open `/sidebar` in the admin studio to add groups, rename sections, reorder entries with up/down controls, attach real unlinked documents in one click, and inspect the live JSON before saving to disk.
