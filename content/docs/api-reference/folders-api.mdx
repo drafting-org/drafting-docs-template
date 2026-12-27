@@ -1,0 +1,32 @@
+---
+title: "Folders API"
+description: "Inspect documentation categories with aggregated counts and create new folders inside content/docs."
+category: "api-reference"
+status: "in-review"
+author: "Tariq Rahman"
+updatedAt: "2026-12-21"
+tags: ["api", "folders", "categories"]
+order: 3
+---
+
+# Folders API
+
+Folders map one-to-one with subdirectories under `content/docs/`. Every folder metric is aggregated live from the `.mdx` files inside it.
+
+## List Folders
+
+```http
+GET /api/folders
+```
+
+Returns an array containing each folder's `name`, `docCount`, `publishedCount`, `draftCount`, `totalWords`, and `lastUpdated` date.
+
+## Create a Folder
+
+```bash
+curl -X POST http://localhost:3000/api/folders \
+  -H "Content-Type: application/json" \
+  -d '{ "name": "integrations" }'
+```
+
+Folder names are normalized to lowercase kebab-case (`a-z`, `0-9`, `-`) before directory creation.

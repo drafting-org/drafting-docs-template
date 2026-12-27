@@ -1,0 +1,26 @@
+---
+title: "Version 2.0 Release Notes"
+description: "Full migration to Next.js App Router, pure TypeScript components, and live MDX repository analytics."
+category: "changelog"
+status: "published"
+author: "Arman Hossen"
+updatedAt: "2026-12-25"
+tags: ["release", "nextjs", "analytics"]
+order: 1
+---
+
+# Version 2.0 Release Notes
+
+Drafting Docs 2.0 replaces the static HTML prototype with a real **Next.js App Router** application built with strict TypeScript components and live data parsed directly from `content/docs/`.
+
+## Highlights
+
+- **Real Overview Dashboard** — Removed all hardcoded placeholder KPIs and replaced them with live aggregations, Recharts timelines, folder distribution bars, status donut charts, and author contribution breakdowns.
+- **16 Seeded MDX Pages** — Added complete guides, API reference pages, CLI docs, and release notes across five folders.
+- **Split-Pane MDX Editor** — Create, edit, preview, and delete `.mdx` files with instant recalculation across every dashboard chart.
+- **Safe MDX Renderer** — Pure TypeScript React rendering with anchor headings, copyable code blocks, tables, callouts, and validated links.
+- **Sidebar & Settings Persistence** — Edit `content/sidebar.json` and `content/site-settings.json` directly from the studio interface.
+
+## Breaking Changes
+
+The standalone `server.js` static prototype server has been retired in favor of native Next.js Route Handlers and Server Components.

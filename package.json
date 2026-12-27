@@ -1,0 +1,31 @@
+{
+  "name": "drafting-docs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 3000 -H 0.0.0.0",
+    "build": "next build",
+    "start": "next start -p 3000 -H 0.0.0.0",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mdxeditor/editor": "^5.0.4",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "express": "^4.21.2",
+    "gray-matter": "^4.0.3",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "octokit": "^5.0.7",
+    "postcss": "^8.5.35",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "zod": "^4.6.7"
+  }
+}

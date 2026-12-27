@@ -1,0 +1,50 @@
+{
+  "groups": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "items": [
+        { "label": "Introduction", "slug": "getting-started/introduction" },
+        { "label": "Installation", "slug": "getting-started/installation" },
+        { "label": "Quickstart", "slug": "getting-started/quickstart" },
+        { "label": "Project Structure", "slug": "getting-started/project-structure" }
+      ]
+    },
+    {
+      "id": "guides",
+      "title": "Authoring Guides",
+      "items": [
+        { "label": "Authoring MDX", "slug": "guides/authoring-mdx" },
+        { "label": "Sidebar Navigation", "slug": "guides/navigation-sidebar" },
+        { "label": "Custom Themes", "slug": "guides/custom-themes" },
+        { "label": "GitHub Sync Workflow", "slug": "guides/github-sync" }
+      ]
+    },
+    {
+      "id": "api-reference",
+      "title": "API Reference",
+      "items": [
+        { "label": "Authentication", "slug": "api-reference/authentication" },
+        { "label": "Documents API", "slug": "api-reference/documents-api" },
+        { "label": "Folders API", "slug": "api-reference/folders-api" },
+        { "label": "Analytics API", "slug": "api-reference/analytics-api" }
+      ]
+    },
+    {
+      "id": "sdk-cli",
+      "title": "SDK & CLI",
+      "items": [
+        { "label": "CLI Overview", "slug": "sdk-cli/cli-overview" },
+        { "label": "Build & Validation", "slug": "sdk-cli/build-commands" }
+      ]
+    },
+    {
+      "id": "changelog",
+      "title": "Changelog",
+      "items": [
+        { "label": "Version 2.0 Release", "slug": "changelog/v2-0-release" },
+        { "label": "Version 1.4 Update", "slug": "changelog/v1-4-update" }
+      ]
+    }
+  ]
+}

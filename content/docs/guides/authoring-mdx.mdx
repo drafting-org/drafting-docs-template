@@ -1,0 +1,48 @@
+---
+title: "Authoring MDX Content"
+description: "Learn supported frontmatter fields, headings, code blocks, callouts, tables, and internal linking conventions."
+category: "guides"
+status: "published"
+author: "Nadia Karim"
+updatedAt: "2026-12-19"
+tags: ["mdx", "frontmatter", "writing"]
+order: 1
+---
+
+# Authoring MDX Content
+
+Every documentation page starts with a YAML frontmatter block enclosed in triple dashes followed by standard Markdown or MDX prose.
+
+## Frontmatter Schema
+
+| Field | Type | Required | Description |
+| :--- | :--- | :--- | :--- |
+| `title` | `string` | Yes | Primary page heading and navigation title |
+| `description` | `string` | Yes | Concise summary used in search results and quality checks |
+| `category` | `string` | Yes | Folder name matching its directory under `content/docs/` |
+| `status` | `enum` | Yes | `published`, `in-review`, `draft`, or `archived` |
+| `author` | `string` | Yes | Contributor name aggregated in dashboard charts |
+| `updatedAt` | `YYYY-MM-DD` | Yes | ISO date driving update timelines and staleness checks |
+| `tags` | `string[]` | No | Topical labels for filtering and discovery |
+| `order` | `number` | No | Sort priority within folder listings |
+
+## Formatting Code Blocks
+
+Specify a language tag after triple backticks so the reader displays a crisp language label and one-click copy action:
+
+```typescript
+export function estimateReadingTime(words: number): number {
+  const wordsPerMinute = 220;
+  return Math.max(1, Math.ceil(words / wordsPerMinute));
+}
+```
+
+## Callouts & Blockquotes
+
+Use blockquotes to highlight important guidance or caveats:
+
+> **Important:** Internal links should start with `/docs/` followed by the folder and document slug. External links are validated to permit only `http:` and `https:` protocols.
+
+## Writing Tables & Lists
+
+Keep column headers short and use left alignment for prose and right alignment for numeric metrics. All tables automatically scroll horizontally on narrower viewports.

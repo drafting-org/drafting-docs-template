@@ -1,0 +1,51 @@
+---
+title: "Installation"
+description: "Install dependencies, configure Node.js 22, and run Drafting Docs locally with npm."
+category: "getting-started"
+status: "published"
+author: "Arman Hossen"
+updatedAt: "2026-12-18"
+tags: ["setup", "nodejs", "npm"]
+order: 2
+---
+
+# Installation
+
+Drafting Docs requires **Node.js 20 or newer** (Node.js 22 LTS recommended) and `npm`. Clone the repository and install dependencies before starting the development server.
+
+## Prerequisites
+
+- Node.js `>= 20.0.0`
+- npm `>= 10.0.0`
+- Git installed locally for commit history inspection
+
+## Install & Run
+
+```bash
+git clone https://github.com/thearmanhossen/drafting-docs.git
+cd drafting-docs
+npm install
+npm run dev
+```
+
+Once the server boots, open `http://localhost:3000` in your browser. Visit `/dashboard` for the analytics studio or `/docs` for the public reader.
+
+## Production Build
+
+Run the TypeScript compiler and Next.js standalone build to verify everything compiles cleanly:
+
+```bash
+npm run lint
+npm run build
+npm run start
+```
+
+> **Tip:** All analytics routes execute on the server runtime, so newly created `.mdx` files appear on the dashboard immediately after saving.
+
+## Troubleshooting
+
+If port `3000` is already bound on your machine, supply a custom port via environment variable:
+
+```bash
+PORT=3001 npm run dev
+```
